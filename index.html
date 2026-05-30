@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Academia de Conductores El Profe Acosta | Escuela de Manejo en Castelar</title>
+<meta content="Aprendé a manejar en Castelar con la Academia de conductores El profe Acosta. Clases a domicilio, 30 años de experiencia y paciencia total." name="description"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        .whatsapp-pulse {
+            animation: pulse-green 2s infinite;
+        }
+        @keyframes pulse-green {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 114, 50, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(0, 114, 50, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 114, 50, 0); }
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-secondary": "#ffffff",
+                "inverse-surface": "#263142",
+                "on-secondary-fixed-variant": "#005322",
+                "on-background": "#111c2c",
+                "error": "#ba1a1a",
+                "inverse-on-surface": "#ebf1ff",
+                "surface-container-lowest": "#ffffff",
+                "outline-variant": "#c3c6d1",
+                "on-tertiary": "#ffffff",
+                "on-surface": "#111c2c",
+                "secondary": "#006d2f",
+                "surface-container-high": "#dee8ff",
+                "primary-fixed": "#d5e3ff",
+                "on-secondary-container": "#007232",
+                "primary-fixed-dim": "#a7c8ff",
+                "on-tertiary-fixed": "#191c1e",
+                "on-tertiary-container": "#999c9f",
+                "secondary-container": "#5dfd8a",
+                "outline": "#737780",
+                "on-primary-fixed": "#001b3c",
+                "surface-tint": "#3a5f94",
+                "primary": "#001e40",
+                "secondary-fixed": "#66ff8e",
+                "tertiary-container": "#303436",
+                "inverse-primary": "#a7c8ff",
+                "on-primary-fixed-variant": "#1f477b",
+                "on-tertiary-fixed-variant": "#44474a",
+                "surface-container-highest": "#d8e3fa",
+                "primary-container": "#003366",
+                "on-error": "#ffffff",
+                "on-primary": "#ffffff",
+                "surface-container-low": "#f0f3ff",
+                "surface-bright": "#f9f9ff",
+                "on-surface-variant": "#43474f",
+                "on-primary-container": "#799dd6",
+                "secondary-fixed-dim": "#3de273",
+                "on-secondary-fixed": "#002109",
+                "error-container": "#ffdad6",
+                "on-error-container": "#93000a",
+                "tertiary-fixed-dim": "#c4c7ca",
+                "surface": "#f9f9ff",
+                "surface-dim": "#cfdaf1",
+                "tertiary-fixed": "#e0e3e6",
+                "tertiary": "#1b1f21",
+                "surface-variant": "#d8e3fa",
+                "surface-container": "#e7eeff",
+                "background": "#f9f9ff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "container-max-width": "1200px",
+                "section-gap-mobile": "48px",
+                "gutter": "24px",
+                "section-gap-desktop": "80px",
+                "base": "8px"
+            },
+            "fontFamily": {
+                "body-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "body-md": ["Inter"],
+                "headline-sm": ["Montserrat"],
+                "headline-lg-mobile": ["Montserrat"],
+                "headline-md": ["Montserrat"],
+                "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-8 py-4 bg-surface/90 backdrop-blur-md border-b border-outline-variant transition-all duration-300">
+<a class="text-headline-sm font-headline-sm font-bold text-primary" href="#">Academia El Profe Acosta</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 transition-colors" href="#hero">Inicio</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#ubicacion">Ubicación</a>
+</nav>
+<a class="bg-secondary text-on-secondary px-6 py-2.5 rounded-full font-label-md flex items-center gap-2 transition-transform active:scale-95 whatsapp-pulse" href="https://wa.me/5491170549472">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+            WhatsApp
+        </a>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center overflow-hidden" id="hero">
+<div class="absolute inset-0 z-0">
+<img alt="Academia de Conductores Hero" class="w-full h-full object-cover brightness-[0.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKhkw02PXOqLkwW_RyeAchVnsLmT6O__4hwr6tnv4w2EDh1-TQD33IEGXk8gCBfNNFwxpxK7uAMuzEHY9qXwC_rz_X8vz_cpMknFqIsAsqwGFKPmKISzYhNikviIjUPyVgRPbesj8Z_GyTVI0lOrkHTVNAu_ECknOUQGi3Zx3PIP8B71frQZExq1xG-OkbNPpxJka8JPo8csqinPm8D__dRhBdF7otOqZZ1aea1V7mtxr_DLi6adLaJjsPFCp_IxmpvNYe1EAnlFk2"/>
+</div>
+<div class="relative z-10 container mx-auto px-6 text-center max-w-4xl">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-secondary mb-6">
+                Aprendé a Manejar en Castelar con Expertos
+            </h1>
+<p class="font-body-lg text-body-lg text-surface-container-low mb-10 max-w-2xl mx-auto">
+                Más de 30 años de experiencia formando conductores responsables con paciencia y seguridad.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="bg-secondary hover:bg-on-secondary-container text-on-secondary px-8 py-4 rounded-xl font-headline-sm flex items-center justify-center gap-3 transition-all shadow-lg hover:-translate-y-1" href="https://wa.me/5491170549472">
+<span class="material-symbols-outlined text-3xl">add_business</span>
+                    Contactar por WhatsApp
+                </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce hidden md:block">
+<span class="material-symbols-outlined text-on-secondary text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Sobre Nosotros -->
+<section class="py-20 md:py-[80px] bg-surface" id="nosotros">
+<div class="container mx-auto px-6 max-w-container-max-width">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-full -z-10 transition-transform group-hover:scale-105"></div>
+<img alt="Instructor de manejo" class="rounded-full w-full aspect-square object-cover shadow-xl border-8 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYyLRV7mA9JyKeB_-dWTDYOsbaEhmMVBgeJJHxnr1ncgkwlLA-CzlO01mOinOwtorJqWyrgzoOIyArQIynR3_5xjnWp9xyYcPbwiD_ErP1fbiP0d6QUchKxY2OXpNYoIDCEH2cEX1pkmipWrBmt1ITaz80odx7bu__le0kZeZA92hFoMev2OP0wvHRTZ0_TG7QOZvK1qwSSf-04jJaR3QftUcPgxeMZDEVUrTNcWkKGxp5LUF27uy4k9A2us8hKvVWZcxg-JfyEPVi"/>
+</div>
+<div class="space-y-6">
+<span class="text-primary font-label-md uppercase tracking-widest bg-primary-fixed px-4 py-1 rounded-full">Nuestra Historia</span>
+<h2 class="font-headline-md text-headline-md text-primary">Seguridad y Confianza al Volante</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        En <span class="font-bold text-primary">Academia de conductores El profe Acosta</span> sabemos que aprender a conducir transforma tu vida. Te acompañamos con la seguridad que te merecés en Castelar.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Nos avalan más de 30 años de experiencia dedicados a la formación de conductores conscientes. Nuestro enfoque se basa en tres pilares fundamentales:
+                    </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 py-4">
+<div class="bg-surface-container-low p-4 rounded-xl text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">favorite</span>
+<p class="font-label-md text-primary">Paciencia</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">verified_user</span>
+<p class="font-label-md text-primary">Respeto</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2">psychology</span>
+<p class="font-label-md text-primary">Calma</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Beneficios - Bento Style -->
+<section class="py-16 bg-surface-container-low">
+<div class="container mx-auto px-6 max-w-container-max-width">
+<h2 class="font-headline-md text-headline-md text-center mb-12 text-primary">¿Por qué elegirnos?</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-white p-8 rounded-full border border-outline-variant flex flex-col justify-center">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4">calendar_today</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">30 años de trayectoria</h3>
+<p class="text-on-surface-variant">Una vida dedicada a enseñar en las calles de Castelar.</p>
+</div>
+<div class="bg-primary text-on-primary p-8 rounded-full flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-4xl mb-4">directions_car</span>
+<h3 class="font-label-md">Vehículos adaptados</h3>
+</div>
+<div class="bg-white p-8 rounded-full border border-outline-variant flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">person_check</span>
+<h3 class="font-label-md">Instructores pacientes</h3>
+</div>
+<div class="md:col-span-4 bg-surface-container-highest p-8 rounded-full border border-outline-variant flex flex-col md:flex-row items-center gap-8 justify-between">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-3xl">star</span>
+</div>
+<div>
+<p class="font-headline-sm text-primary">Clases 100% Personalizadas</p>
+<p class="text-on-surface-variant">Nos adaptamos a tu ritmo y horarios específicos.</p>
+</div>
+</div>
+<a class="bg-primary text-on-primary px-8 py-3 rounded-full hover:bg-on-primary-fixed-variant transition-colors" href="https://wa.me/5491170549472">Consultar turnos</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Servicios -->
+<section class="py-20 bg-surface" id="servicios">
+<div class="container mx-auto px-6 max-w-container-max-width text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Nuestros Servicios</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Ofrecemos soluciones integrales para que te sientas seguro al volante desde el primer día.</p>
+</div>
+<div class="container mx-auto px-6 max-w-container-max-width grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Servicio 1 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-xl transition-all hover:-translate-y-2 group">
+<div class="w-16 h-16 bg-surface-container-low rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl">home_pin</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Clases a Domicilio</h3>
+<p class="text-on-surface-variant mb-6">Comodidad total, vamos a tu puerta para que no pierdas tiempo en traslados.</p>
+<div class="h-1 w-12 bg-primary/20 rounded-full"></div>
+</div>
+<!-- Servicio 2 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-xl transition-all hover:-translate-y-2 group">
+<div class="w-16 h-16 bg-surface-container-low rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl">school</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Curso para Principiantes</h3>
+<p class="text-on-surface-variant mb-6">Aprendé desde cero sin presiones, con la paciencia que nos caracteriza.</p>
+<div class="h-1 w-12 bg-primary/20 rounded-full"></div>
+</div>
+<!-- Servicio 3 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-xl transition-all hover:-translate-y-2 group">
+<div class="w-16 h-16 bg-surface-container-low rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl">assignment_turned_in</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Preparación para Examen</h3>
+<p class="text-on-surface-variant mb-6">Éxito asegurado en tu prueba municipal. Conocé el circuito y las reglas.</p>
+<div class="h-1 w-12 bg-primary/20 rounded-full"></div>
+</div>
+<!-- Servicio 4 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-xl transition-all hover:-translate-y-2 group">
+<div class="w-16 h-16 bg-surface-container-low rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Miedo al Tránsito</h3>
+<p class="text-on-surface-variant mb-6">Clases especiales para ganar confianza en zonas difíciles y tráfico real.</p>
+<div class="h-1 w-12 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Galería -->
+<section class="py-12 bg-surface">
+<div class="container mx-auto px-6 max-w-container-max-width">
+<div class="rounded-3xl overflow-hidden shadow-2xl relative group">
+<img alt="Flota de la academia" class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPcF7pWOhG4r6ycWssDFxh87MaSjNCn12BgQXENu-5bcmoFZC_R2LfFzXxV9wfsGu6y79_dePEpJcoo0v4HdQgwDEwNV8_VGxD-RZYMqaLoMASfvMb5_sR90KIsIMvngn93b1Chorrxxs4GIGD88KMZT7l2uwhzg3R5PoNPtD2UV2v2G2b3z1RmAIwZ1wi1WYrkQTcv99f0IbS_BDdlC_VMOJV9hZ6mmdo6Gnt8A8tUeO3GZsxb_ERhIeawcf90H389MeS8LnMC_Wj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-12">
+<div class="text-on-primary">
+<h3 class="font-headline-md text-headline-md mb-2">Nuestra Flota Profesional</h3>
+<p class="font-body-lg text-body-lg opacity-90">Vehículos modernos y seguros para tu aprendizaje.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonios -->
+<section class="py-20 bg-surface-container-low">
+<div class="container mx-auto px-6 max-w-container-max-width">
+<div class="text-center mb-16">
+<div class="inline-flex items-center gap-2 mb-4 bg-white px-6 py-2 rounded-full border border-outline-variant">
+<div class="flex">
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-bold text-primary">5.0</span>
+<span class="text-on-surface-variant">en Google</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Lo que dicen nuestros alumnos</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonio 1 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant shadow-sm relative">
+<span class="material-symbols-outlined absolute top-8 right-8 text-surface-variant text-5xl">format_quote</span>
+<p class="text-on-surface-variant italic mb-6">"Excelente academia. El profe Acosta tiene una paciencia increíble para enseñar a quienes somos más nerviosos. ¡Aprobé a la primera!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center font-bold text-primary">MA</div>
+<div>
+<p class="font-bold">Martín A.</p>
+<p class="text-xs text-on-surface-variant">Hace 2 meses</p>
+</div>
+</div>
+</div>
+<!-- Testimonio 2 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant shadow-sm relative">
+<span class="material-symbols-outlined absolute top-8 right-8 text-surface-variant text-5xl">format_quote</span>
+<p class="text-on-surface-variant italic mb-6">"Muy puntuales y profesionales. Las clases a domicilio son lo mejor, me ahorraron mucho tiempo. Súper recomendados en Castelar."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-secondary">LG</div>
+<div>
+<p class="font-bold">Lucía G.</p>
+<p class="text-xs text-on-surface-variant">Hace 1 mes</p>
+</div>
+</div>
+</div>
+<!-- Testimonio 3 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant shadow-sm relative">
+<span class="material-symbols-outlined absolute top-8 right-8 text-surface-variant text-5xl">format_quote</span>
+<p class="text-on-surface-variant italic mb-6">"Tenía mucho miedo al tránsito pesado pero con las técnicas que me enseñaron gané mucha confianza. Gracias profe Acosta."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center font-bold text-primary">DP</div>
+<div>
+<p class="font-bold">Daniel P.</p>
+<p class="text-xs text-on-surface-variant">Hace 3 semanas</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ubicación y Contacto -->
+<section class="py-20 bg-surface" id="ubicacion">
+<div class="container mx-auto px-6 max-w-container-max-width">
+<div class="bg-white rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row border border-outline-variant">
+<div class="flex-1 p-12 bg-primary text-on-primary">
+<h2 class="font-headline-md text-headline-md mb-8">Nuestra Ubicación</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+<div>
+<p class="font-bold">Dirección</p>
+<p class="opacity-90">Blas Parera 1904, Castelar, Buenos Aires</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">schedule</span>
+<div>
+<p class="font-bold">Horarios de Atención</p>
+<p class="opacity-90">Lunes a Sábado: 8 a.m. a 6 p.m.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">call</span>
+<div>
+<p class="font-bold">Teléfono</p>
+<p class="opacity-90">011 7054-9472</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<a class="w-full bg-secondary text-on-secondary py-5 rounded-xl font-headline-sm flex items-center justify-center gap-3 transition-transform active:scale-95 whatsapp-pulse" href="https://wa.me/5491170549472">
+<span class="material-symbols-outlined">chat</span>
+                            Iniciá tu curso hoy por WhatsApp
+                        </a>
+</div>
+</div>
+<div class="flex-1 min-h-[400px]">
+<img alt="Mapa de ubicación en Castelar" class="w-full h-full object-cover" data-alt="A detailed, professional digital map representation of the Castelar neighborhood in Buenos Aires, emphasizing the specific location of Blas Parera 1904. The map features a modern, clean light-mode aesthetic with soft grey streets and subtle primary blue accents for landmarks. The style is professional and corporate, using a minimalist color palette that aligns with the driving school's branding. Soft ambient lighting illuminates the digital cartography, creating a stable and reliable atmosphere." data-location="Castelar, Buenos Aires" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN2_8sD10is8oB3_n8YqJB3f35nrbTXbp8PL0I3DDr6ZUfirwf7lT_Y2r6vYD9xVIHVvYn1OPBGGBx8rw0-gDzapvJgDcvlR_8QyTuxphRkF0XaSkT7wo6kGL1vXn1Dgm-6trBqsRSJWq8SkepFqj3HnfYEhun_lRXSENVXQCncebzS7kOG794J4crASD-R-uRcTFZT3vjp1qpc4qJvaYA8m0HeoZZuwOUcPLL9Dvv5smniJoICr5QsU-JA_3zo1A5Mp4iEHsx_QVa"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 md:px-8 bg-surface-container-low flex flex-col items-center gap-8 border-t border-outline-variant">
+<div class="container mx-auto max-w-container-max-width flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-center md:text-left">
+<p class="text-headline-sm font-headline-sm font-bold text-primary mb-2">Academia El Profe Acosta</p>
+<p class="text-on-surface-variant font-body-md">Expertos en formación de conductores desde hace 30 años.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#hero">Inicio</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors" href="#ubicacion">Ubicación</a>
+</nav>
+<a class="bg-secondary text-on-secondary px-6 py-2.5 rounded-full font-label-md flex items-center gap-2 transition-transform active:scale-95" href="https://wa.me/5491170549472">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                Consultar ahora
+            </a>
+</div>
+<div class="w-full h-px bg-outline-variant/30"></div>
+<p class="text-on-surface-variant font-label-md text-center opacity-70">
+            © 2024 Academia de conductores El Profe Acosta. Todos los derechos reservados.
+        </p>
+</footer>
+<!-- Botón Flotante WhatsApp Mobile -->
+<a class="md:hidden fixed bottom-6 right-6 w-16 h-16 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-2xl z-[100] whatsapp-pulse" href="https://wa.me/5491170549472">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Sticky header background shift
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-3', 'shadow-md');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-3', 'shadow-md');
+                header.classList.add('py-4');
+            }
+        });
+    </script>
+</body></html>
